@@ -3,3 +3,4 @@
 import FMCG40.Basic
 import FMCG40.Chain
 import FMCG40.Adaptive
+import FMCG40.TraceChecker
